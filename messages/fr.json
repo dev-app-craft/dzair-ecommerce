@@ -1,0 +1,554 @@
+{
+  "meta": {
+    "title": "Dzair Ecommerce — Espace de travail du commerçant algérien",
+    "description": "Plateforme algérienne pour gérer votre boutique : commandes, stock, livraison et rapports de ventes au même endroit."
+  },
+  "common": {
+    "appName": "Dzair Ecommerce",
+    "loading": "Chargement…",
+    "retry": "Réessayer",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "search": "Rechercher",
+    "close": "Fermer",
+    "soon": "Bientôt",
+    "all": "Tout",
+    "back": "Retour",
+    "home": "Accueil",
+    "more": "Plus",
+    "of": "sur"
+  },
+  "nav": {
+    "overview": "Vue d’ensemble",
+    "orders": "Commandes",
+    "products": "Produits",
+    "customers": "Clients",
+    "shipping": "Livraison",
+    "marketing": "Marketing",
+    "reports": "Rapports",
+    "settings": "Paramètres",
+    "design": "Design system",
+    "groups": {
+      "operations": "Opérations",
+      "growth": "Croissance",
+      "workspace": "Espace"
+    }
+  },
+  "shell": {
+    "skip": "Aller au contenu",
+    "search": "Rechercher une commande, un produit, un client…",
+    "notifications": "Notifications",
+    "theme": "Thème",
+    "themeLight": "Clair",
+    "themeDark": "Sombre",
+    "themeSystem": "Système",
+    "language": "Langue",
+    "logout": "Se déconnecter",
+    "account": "Compte",
+    "menu": "Menu",
+    "closeMenu": "Fermer le menu",
+    "store": "Boutique",
+    "plan": "Formule",
+    "commandHint": "Tapez pour filtrer · Entrée pour ouvrir · Échap pour fermer",
+    "noResults": "Aucun résultat",
+    "commandGroups": {
+      "pages": "Pages",
+      "actions": "Actions"
+    }
+  },
+  "auth": {
+    "eyebrow": "Espace de travail du commerçant",
+    "loginTitle": "Connexion",
+    "loginSubtitle": "Accédez à l’espace de travail de votre boutique.",
+    "registerTitle": "Créez votre boutique",
+    "registerSubtitle": "Une minute vous sépare de la première commande.",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "name": "Nom complet",
+    "storeName": "Nom de la boutique",
+    "loginButton": "Se connecter",
+    "registerButton": "Créer un compte",
+    "pendingLogin": "Vérification…",
+    "pendingRegister": "Création…",
+    "noAccount": "Pas encore de compte ?",
+    "haveAccount": "Vous avez déjà un compte ?",
+    "toRegister": "Créer une boutique",
+    "toLogin": "Se connecter",
+    "demoTitle": "Compte de démonstration local",
+    "demoHint": "Pour la recherche et le développement uniquement — jamais en production.",
+    "showPassword": "Afficher le mot de passe",
+    "hidePassword": "Masquer le mot de passe",
+    "points": {
+      "secure": "Session protégée par cookie httpOnly et Argon2id",
+      "languages": "Arabe · Français · Anglais",
+      "theme": "Thème clair et sombre, même contraste"
+    },
+    "errors": {
+      "required": "Ce champ est obligatoire.",
+      "invalidEmail": "Saisissez une adresse e-mail valide.",
+      "tooShort": "Mot de passe trop court (8 caractères minimum).",
+      "needsLetterDigit": "Utilisez au moins une lettre et un chiffre.",
+      "emailTaken": "Cette adresse est déjà utilisée.",
+      "invalidCredentials": "E-mail ou mot de passe incorrect.",
+      "rateLimited": "Trop de tentatives. Réessayez dans {seconds} s.",
+      "generic": "Une erreur inattendue est survenue. Réessayez.",
+      "invalidInput": "Vérifiez les champs signalés."
+    },
+    "success": {
+      "welcome": "Bienvenue {name}, votre boutique est prête."
+    },
+    "demoPasswordLabel": "Mot de passe"
+  },
+  "dashboard": {
+    "eyebrow": "Espace de travail du commerçant",
+    "title": "Chaque commande sous contrôle",
+    "subtitle": "Des commandes aux statuts clairs, un stock qui alerte avant la rupture, et des ventes lisibles d’un seul regard.",
+    "greeting": "Bonjour {name}",
+    "kpis": {
+      "ordersToday": "Commandes du jour",
+      "ordersTodayHint": "{delta} par rapport à hier",
+      "revenueMonth": "Ventes du mois",
+      "revenueMonthHint": "Commandes confirmées et livrées",
+      "pendingConfirm": "À confirmer",
+      "pendingConfirmHint": "Appelez avant l’expédition",
+      "deliveryRate": "Taux de livraison",
+      "deliveryRateHint": "30 derniers jours"
+    },
+    "today": "Aujourd’hui",
+    "thisMonth": "Ce mois",
+    "last30": "30 derniers jours",
+    "recentOrders": "Dernières commandes",
+    "viewAll": "Voir toutes les commandes",
+    "lowStock": "Stock faible",
+    "unitsLeft": "{count, plural, =0 {épuisé} one {# restant} other {# restants}}",
+    "noOrders": "Aucune commande pour le moment.",
+    "noLowStock": "Tous les produits sont au-dessus du seuil.",
+    "needsAction": "Action requise",
+    "emptyInventory": "Aucun produit ajouté."
+  },
+  "orders": {
+    "title": "Commandes",
+    "subtitle": "Suivez chaque commande de la confirmation à la livraison, et voyez ce qui demande un appel.",
+    "searchPlaceholder": "Rechercher par numéro, nom ou téléphone",
+    "filter": "Filtrer par statut",
+    "count": "{count, plural, =0 {Aucune commande} one {1 commande} other {# commandes}}",
+    "table": {
+      "number": "Commande",
+      "customer": "Client",
+      "wilaya": "Wilaya",
+      "total": "Total",
+      "status": "Statut",
+      "date": "Date"
+    },
+    "empty": {
+      "title": "Aucune commande",
+      "description": "La première commande apparaîtra ici avec son statut."
+    },
+    "emptyFiltered": {
+      "title": "Aucun résultat",
+      "description": "Essayez un autre statut ou effacez la recherche."
+    },
+    "error": {
+      "title": "Impossible de charger les commandes",
+      "description": "Une erreur est survenue lors de la lecture de la base."
+    },
+    "status": {
+      "PENDING": "À confirmer",
+      "CONFIRMED": "Confirmée",
+      "SHIPPED": "En livraison",
+      "DELIVERED": "Livrée",
+      "RETURNED": "Retournée",
+      "CANCELLED": "Annulée"
+    },
+    "detail": {
+      "items": "Articles de la commande",
+      "info": "Détails du client",
+      "customer": "Nom",
+      "phone": "Téléphone",
+      "address": "Adresse",
+      "wilaya": "Wilaya et commune",
+      "placed": "Passée le",
+      "changeStatus": "Changer le statut",
+      "nextStatus": "Statut suivant",
+      "note": "Note (facultatif)",
+      "notePlaceholder": "ex. confirmée par téléphone",
+      "saveStatus": "Mettre à jour",
+      "history": "Historique des statuts",
+      "noHistory": "Aucun changement pour l’instant.",
+      "noTransition": "Aucune transition possible depuis ce statut."
+    },
+    "errors": {
+      "generic": "Échec de l’enregistrement, réessayez.",
+      "forbidden": "Vous n’avez pas la permission pour cette action.",
+      "notFound": "Commande introuvable.",
+      "transition": "Transition de statut non autorisée."
+    },
+    "live": {
+      "on": "Mise à jour en direct",
+      "connecting": "Connexion…"
+    }
+  },
+  "products": {
+    "title": "Produits",
+    "subtitle": "Votre catalogue : prix, stock et état de publication.",
+    "new": "Nouveau produit",
+    "counts": "{total} produits · {published} publiés",
+    "loadFailed": "Impossible de charger les produits. Réessayez.",
+    "publish": "Publier",
+    "unpublish": "Dépublier",
+    "status": {
+      "draft": "Brouillon",
+      "published": "Publié",
+      "archived": "Archivé"
+    },
+    "columns": {
+      "product": "Produit",
+      "price": "Prix",
+      "stock": "Stock",
+      "status": "Statut"
+    },
+    "empty": {
+      "title": "Aucun produit",
+      "body": "Ajoutez votre premier produit ; il apparaîtra une fois publié."
+    },
+    "form": {
+      "createTitle": "Nouveau produit",
+      "createSubtitle": "Choisissez « Publié » pour l'afficher immédiatement.",
+      "editTitle": "Modifier le produit",
+      "name": "Nom du produit",
+      "description": "Description",
+      "price": "Prix (DZD)",
+      "compareAtPrice": "Prix barré (facultatif)",
+      "stock": "Quantité en stock",
+      "lowStockThreshold": "Seuil d'alerte de stock",
+      "status": "État de publication",
+      "statusDraft": "Brouillon",
+      "statusPublished": "Publié",
+      "save": "Enregistrer",
+      "saving": "Enregistrement…",
+      "hint": "Les modifications apparaissent immédiatement en boutique.",
+      "errors": {
+        "nameLength": "Le nom est trop court (2 caractères minimum).",
+        "invalidPrice": "Saisissez un prix valide supérieur à zéro.",
+        "invalidNumber": "Saisissez un nombre entier.",
+        "forbidden": "Vous n'avez pas le droit de modifier les produits.",
+        "generic": "Enregistrement impossible, vérifiez les champs."
+      }
+    }
+  },
+  "storefront": {
+    "eyebrow": "Boutique en ligne",
+    "intro": "Commandez et payez à la livraison. Livraison dans les 58 wilayas.",
+    "productsTitle": "Tous les produits",
+    "productsCount": "{count} produits",
+    "loadFailed": "Impossible de charger les produits.",
+    "addToCart": "Ajouter au panier",
+    "outOfStock": "Rupture de stock",
+    "inStock": "En stock — {count} disponibles",
+    "quantity": "Quantité",
+    "backToStore": "Tous les produits",
+    "badges": {
+      "cod": "Paiement à la livraison",
+      "delivery": "Livraison dans 58 wilayas",
+      "returns": "Retour sous 7 jours"
+    },
+    "empty": {
+      "title": "Aucun produit publié",
+      "body": "Revenez bientôt, la boutique se prépare."
+    },
+    "shell": {
+      "cart": "Panier",
+      "codNote": "Paiement à la livraison — nous vous appelons pour confirmer."
+    }
+  },
+  "cart": {
+    "title": "Votre panier",
+    "subtitle": "Ajustez les quantités, puis finalisez la commande.",
+    "update": "Mettre à jour",
+    "remove": "Retirer",
+    "quantity": "Quantité",
+    "lineQuantity": "× {count, number}",
+    "summary": "Récapitulatif",
+    "subtotal": "Sous-total",
+    "shipping": "Livraison",
+    "freeShipping": "Offerte",
+    "total": "Total",
+    "belowMinimum": "En dessous du minimum de la boutique.",
+    "checkout": "Finaliser la commande",
+    "continue": "Continuer mes achats",
+    "empty": {
+      "title": "Votre panier est vide",
+      "body": "Ajoutez un produit pour commencer.",
+      "action": "Voir les produits"
+    }
+  },
+  "checkout": {
+    "title": "Finaliser la commande",
+    "subtitle": "Paiement à la livraison — sans carte.",
+    "name": "Nom complet",
+    "phone": "Numéro de téléphone",
+    "wilaya": "Wilaya",
+    "commune": "Commune",
+    "address": "Adresse",
+    "note": "Remarque (facultatif)",
+    "placeOrder": "Confirmer la commande",
+    "placing": "Envoi…",
+    "codNotice": "Nous vous appelons avant l'expédition.",
+    "summary": "Récapitulatif",
+    "shipping": "Livraison",
+    "freeShipping": "Offerte",
+    "total": "Total",
+    "editCart": "Modifier le panier",
+    "errors": {
+      "required": "Ce champ est obligatoire.",
+      "invalidPhone": "Saisissez un numéro algérien valide (ex. 0555123456).",
+      "generic": "La commande n'a pas pu être envoyée. Réessayez.",
+      "emptyCart": "Votre panier est vide.",
+      "rateLimited": "Trop de tentatives, patientez un instant.",
+      "storeClosed": "La boutique n'est pas disponible pour le moment.",
+      "belowMinimum": "En dessous du minimum de la boutique.",
+      "outOfStock": "Un article est en rupture ; ajustez le panier."
+    }
+  },
+  "orderPlaced": {
+    "title": "Commande enregistrée",
+    "subtitle": "Nous vous appelons pour confirmer la commande et la livraison.",
+    "number": "Numéro de commande",
+    "customer": "Nom",
+    "status": "Statut",
+    "statusPending": "En attente de confirmation",
+    "phone": "Téléphone",
+    "wilaya": "Wilaya",
+    "total": "Total",
+    "payment": "Paiement",
+    "paymentCod": "Paiement à la livraison",
+    "callNote": "Conservez le numéro de commande.",
+    "back": "Continuer mes achats"
+  },
+  "design": {
+    "title": "Design system Dzair",
+    "subtitle": "Tokens, composants et états — la référence unique de tous les écrans.",
+    "tokens": "Tokens",
+    "typography": "Typographie",
+    "buttons": "Boutons",
+    "badges": "Statuts",
+    "forms": "Champs",
+    "states": "États de contenu",
+    "table": "Tableaux",
+    "feedback": "Retour utilisateur",
+    "motion": "Mouvement",
+    "a11y": "Accessibilité",
+    "note": "Cette page est rendue par l’application elle-même et utilise les vrais tokens, pas une copie figée.",
+    "sampleHeading": "Chaque commande sous contrôle",
+    "sampleBody": "Texte principal à 15 px, secondaire à 13 px, chiffres tabulaires sur tous les montants.",
+    "dangerNote": "Action irréversible.",
+    "toastSuccess": "Modifications enregistrées.",
+    "toastError": "Échec de l’enregistrement, réessayez.",
+    "emptyTitle": "Aucune commande aujourd’hui",
+    "emptyBody": "La première commande apparaîtra ici.",
+    "errorTitle": "Impossible de charger les données",
+    "errorBody": "Vérifiez la connexion puis réessayez."
+  },
+  "toast": {
+    "saved": "Enregistré.",
+    "error": "Une erreur est survenue.",
+    "loggedOut": "Déconnecté."
+  },
+  "settings": {
+    "title": "Paramètres",
+    "subtitle": "Identité de la boutique et coordonnées affichés sur les factures et les messages de commande.",
+    "fields": {
+      "name": "Nom de la boutique",
+      "slug": "Identifiant d’URL",
+      "orderPrefix": "Préfixe du numéro de commande",
+      "supportPhone": "Téléphone du support",
+      "supportEmail": "E-mail du support"
+    },
+    "save": "Enregistrer",
+    "saved": "Enregistré.",
+    "readOnly": "Vous n’avez pas la permission de modifier les paramètres.",
+    "errors": {
+      "invalid": "Valeur invalide",
+      "slugTaken": "Cet identifiant est utilisé par une autre boutique"
+    }
+  },
+  "customers": {
+    "title": "Clients",
+    "subtitle": "Votre base clients avec le nombre de commandes, les dépenses totales et la dernière commande.",
+    "count": "{count, plural, =0 {Aucun client} one {1 client} other {# clients}}",
+    "searchPlaceholder": "Rechercher par nom, téléphone ou e-mail",
+    "empty": "Aucun client pour l’instant.",
+    "error": "Impossible de charger les clients.",
+    "table": {
+      "name": "Client",
+      "phone": "Téléphone",
+      "orders": "Commandes",
+      "spent": "Total dépensé",
+      "lastOrder": "Dernière commande"
+    }
+  },
+  "shipping": {
+    "title": "Livraison",
+    "subtitle": "Transporteurs disponibles et état des expéditions.",
+    "error": "Impossible de charger les données de livraison.",
+    "empty": "Aucun transporteur enregistré.",
+    "kpis": {
+      "connected": "Transporteurs connectés",
+      "connectedHint": "sur les transporteurs disponibles",
+      "toShip": "Commandes à expédier",
+      "toShipHint": "confirmées ou expédiées",
+      "inTransit": "Expéditions en cours",
+      "inTransitHint": "selon le statut d'expédition",
+      "delivered": "Expéditions livrées",
+      "deliveredHint": "total livré"
+    },
+    "providers": {
+      "title": "Transporteurs",
+      "description": "Fournisseurs disponibles pour votre espace.",
+      "company": "Transporteur",
+      "api": "Connexion",
+      "status": "Statut",
+      "apiType": "API directe",
+      "manualType": "Saisie manuelle",
+      "connected": "Connecté",
+      "notConnected": "Non connecté",
+      "default": "Par défaut"
+    },
+    "accounts": {
+      "title": "Connexions transporteurs",
+      "description": "Connectez votre compte transporteur pour créer des colis, imprimer les étiquettes et recevoir les mises à jour de statut.",
+      "empty": "Aucun transporteur connecté pour le moment.",
+      "sandbox": "Bac à sable",
+      "default": "Par défaut",
+      "test": "Tester la connexion",
+      "testOk": "La connexion fonctionne.",
+      "setDefault": "Définir par défaut",
+      "disconnect": "Déconnecter",
+      "connectCarrier": "Connecter {carrier}",
+      "reconnect": "Modifier les clés {carrier}",
+      "save": "Enregistrer et tester",
+      "sandboxMode": "Mode bac à sable (sans clés réelles)",
+      "sandboxHint": "Utilisez des clés commençant par test_ pour essayer la connexion et l'expédition sans consommer de crédit transporteur.",
+      "isDefault": "Utiliser par défaut pour cette boutique",
+      "webhookSecretHint": "Collez cette clé dans le tableau de bord du transporteur pour vérifier les statuts. Elle ne s'affiche qu'une fois.",
+      "success": {
+        "connected": "Transporteur connecté et testé."
+      },
+      "status": {
+        "connected": "Connecté",
+        "notConnected": "Non connecté"
+      },
+      "fields": {
+        "id": "Identifiant API",
+        "token": "Jeton API",
+        "from_wilaya": "Wilaya de départ",
+        "webhook_secret": "Secret webhook",
+        "key": "Clé du compte",
+        "domain": "Domaine du compte"
+      },
+      "errors": {
+        "generic": "L'opération n'a pas pu aboutir.",
+        "required": "Renseignez les champs obligatoires.",
+        "forbidden": "Vous n'avez pas le droit de gérer l'expédition.",
+        "connection": "Le test de connexion au transporteur a échoué.",
+        "connectionDetail": "Échec du test de connexion : {message}"
+      }
+    },
+    "ship": {
+      "title": "Expédition",
+      "tracking": "Numéro de suivi",
+      "label": "Imprimer l'étiquette",
+      "sandbox": "Bac à sable",
+      "needsConfirm": "Confirmez d'abord la commande pour l'envoyer à un transporteur.",
+      "noAccounts": "Aucun transporteur connecté",
+      "noAccountsHint": "Connectez un transporteur depuis la page Expédition pour créer cet envoi.",
+      "success": "Expédition créée.",
+      "account": "Transporteur",
+      "deliveryType": "Type de livraison",
+      "home": "À domicile",
+      "desk": "Au bureau de retrait",
+      "submit": "Envoyer avec le transporteur",
+      "status": {
+        "created": "Créée",
+        "in_transit": "En transit",
+        "delivered": "Livrée",
+        "returned": "Retournée",
+        "cancelled": "Annulée",
+        "failed": "Échouée"
+      },
+      "errors": {
+        "notConfirmed": "La commande doit être confirmée avant l'expédition.",
+        "alreadyShipped": "Cette commande a déjà une expédition.",
+        "noAccount": "Aucun compte transporteur n'est connecté.",
+        "forbidden": "Vous n'avez pas le droit de créer cette expédition.",
+        "notFound": "Commande introuvable.",
+        "carrier": "Le transporteur a refusé le colis.",
+        "carrierDetail": "Le transporteur a refusé le colis : {message}",
+        "generic": "L'expédition n'a pas pu être créée."
+      }
+    }
+  },
+  "reports": {
+    "title": "Rapports",
+    "subtitle": "Performance de votre boutique sur les 30 derniers jours.",
+    "error": "Impossible de charger les rapports.",
+    "last30": "30 derniers jours",
+    "kpis": {
+      "orders": "Commandes",
+      "revenue": "Chiffre d'affaires",
+      "average": "Panier moyen",
+      "delivered": "Taux de livraison",
+      "deliveredHint": "sur toutes les commandes"
+    },
+    "daily": {
+      "title": "Ventes quotidiennes",
+      "description": "7 derniers jours"
+    },
+    "statuses": {
+      "title": "Commandes par statut",
+      "description": "Depuis l'ouverture"
+    },
+    "products": {
+      "title": "Meilleures ventes",
+      "description": "30 derniers jours",
+      "empty": "Aucune vente pour l'instant.",
+      "units": "{count, plural, one {# unité} other {# unités}}"
+    },
+    "wilayas": {
+      "title": "Wilayas principales",
+      "description": "Par code de wilaya",
+      "empty": "Aucune commande pour l'instant."
+    }
+  },
+  "marketing": {
+    "title": "Marketing",
+    "subtitle": "Codes promo et pages de contenu.",
+    "error": "Impossible de charger les données marketing.",
+    "kpis": {
+      "promos": "Codes promo",
+      "activeHint": "{count} actif(s)",
+      "redemptions": "Utilisations",
+      "redemptionsHint": "total des utilisations",
+      "pages": "Pages de contenu",
+      "publishedHint": "{count} publiée(s)"
+    },
+    "promos": {
+      "title": "Codes promo",
+      "description": "Codes disponibles dans votre boutique.",
+      "empty": "Aucun code promo pour l'instant.",
+      "code": "Code",
+      "value": "Valeur",
+      "uses": "Utilisations",
+      "status": "Statut",
+      "on": "Actif",
+      "off": "En pause"
+    },
+    "pages": {
+      "title": "Pages de contenu",
+      "description": "Pages d'information de la boutique.",
+      "empty": "Aucune page pour l'instant.",
+      "live": "Publiée",
+      "draft": "Brouillon"
+    }
+  }
+}

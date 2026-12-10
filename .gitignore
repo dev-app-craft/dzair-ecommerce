@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.data/
+out/
+build/
+*.log
+.DS_Store
+next-env.d.ts
+.vitest/
+.mlai/
+*.tsbuildinfo

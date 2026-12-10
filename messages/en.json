@@ -1,0 +1,554 @@
+{
+  "meta": {
+    "title": "Dzair Ecommerce — Workspace for Algerian merchants",
+    "description": "An Algerian platform to run your store: orders, stock, delivery and sales reports in one place."
+  },
+  "common": {
+    "appName": "Dzair Ecommerce",
+    "loading": "Loading…",
+    "retry": "Try again",
+    "cancel": "Cancel",
+    "save": "Save",
+    "search": "Search",
+    "close": "Close",
+    "soon": "Soon",
+    "all": "All",
+    "back": "Back",
+    "home": "Home",
+    "more": "More",
+    "of": "of"
+  },
+  "nav": {
+    "overview": "Overview",
+    "orders": "Orders",
+    "products": "Products",
+    "customers": "Customers",
+    "shipping": "Shipping",
+    "marketing": "Marketing",
+    "reports": "Reports",
+    "settings": "Settings",
+    "design": "Design system",
+    "groups": {
+      "operations": "Operations",
+      "growth": "Growth",
+      "workspace": "Workspace"
+    }
+  },
+  "shell": {
+    "skip": "Skip to content",
+    "search": "Search orders, products, customers…",
+    "notifications": "Notifications",
+    "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeSystem": "System",
+    "language": "Language",
+    "logout": "Sign out",
+    "account": "Account",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "store": "Store",
+    "plan": "Plan",
+    "commandHint": "Type to filter · Enter to open · Esc to close",
+    "noResults": "No matching results",
+    "commandGroups": {
+      "pages": "Pages",
+      "actions": "Actions"
+    }
+  },
+  "auth": {
+    "eyebrow": "Merchant workspace",
+    "loginTitle": "Sign in",
+    "loginSubtitle": "Open your store workspace.",
+    "registerTitle": "Create your store",
+    "registerSubtitle": "One minute to your first order.",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full name",
+    "storeName": "Store name",
+    "loginButton": "Sign in",
+    "registerButton": "Create account",
+    "pendingLogin": "Checking…",
+    "pendingRegister": "Creating…",
+    "noAccount": "No account yet?",
+    "haveAccount": "Already have an account?",
+    "toRegister": "Create a store",
+    "toLogin": "Sign in",
+    "demoTitle": "Local demo account",
+    "demoHint": "For development and research only — never in production.",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "points": {
+      "secure": "Session protected by httpOnly cookies and Argon2id",
+      "languages": "Arabic · French · English",
+      "theme": "Light and dark themes at the same contrast"
+    },
+    "errors": {
+      "required": "This field is required.",
+      "invalidEmail": "Enter a valid email address.",
+      "tooShort": "Password is too short (8 characters minimum).",
+      "needsLetterDigit": "Use at least one letter and one digit.",
+      "emailTaken": "This email is already registered.",
+      "invalidCredentials": "Wrong email or password.",
+      "rateLimited": "Too many attempts. Try again in {seconds}s.",
+      "generic": "Something went wrong. Try again.",
+      "invalidInput": "Check the highlighted fields."
+    },
+    "success": {
+      "welcome": "Welcome {name}, your store is ready."
+    },
+    "demoPasswordLabel": "Password"
+  },
+  "dashboard": {
+    "eyebrow": "Merchant workspace",
+    "title": "Every order under control",
+    "subtitle": "Orders with explicit status, stock that warns before it runs out, and sales you can read at a glance.",
+    "greeting": "Hello {name}",
+    "kpis": {
+      "ordersToday": "Orders today",
+      "ordersTodayHint": "{delta} vs yesterday",
+      "revenueMonth": "Sales this month",
+      "revenueMonthHint": "Confirmed and delivered orders",
+      "pendingConfirm": "Awaiting confirmation",
+      "pendingConfirmHint": "Call before shipping",
+      "deliveryRate": "Delivery rate",
+      "deliveryRateHint": "Last 30 days"
+    },
+    "today": "Today",
+    "thisMonth": "This month",
+    "last30": "Last 30 days",
+    "recentOrders": "Recent orders",
+    "viewAll": "View all orders",
+    "lowStock": "Low stock",
+    "unitsLeft": "{count, plural, one {# left} other {# left}}",
+    "noOrders": "No orders yet.",
+    "noLowStock": "Every product is above its alert threshold.",
+    "needsAction": "Needs action",
+    "emptyInventory": "No products added yet."
+  },
+  "orders": {
+    "title": "Orders",
+    "subtitle": "Track every order from confirmation to delivery, and see what needs a call now.",
+    "searchPlaceholder": "Search by number, name or phone",
+    "filter": "Filter by status",
+    "count": "{count, plural, =0 {No orders} one {1 order} other {# orders}}",
+    "table": {
+      "number": "Order",
+      "customer": "Customer",
+      "wilaya": "Wilaya",
+      "total": "Total",
+      "status": "Status",
+      "date": "Date"
+    },
+    "empty": {
+      "title": "No orders yet",
+      "description": "Your first order will appear here with its status."
+    },
+    "emptyFiltered": {
+      "title": "No matches",
+      "description": "Try another status or clear the search."
+    },
+    "error": {
+      "title": "Could not load orders",
+      "description": "Reading from the database failed."
+    },
+    "status": {
+      "PENDING": "Awaiting confirmation",
+      "CONFIRMED": "Confirmed",
+      "SHIPPED": "Out for delivery",
+      "DELIVERED": "Delivered",
+      "RETURNED": "Returned",
+      "CANCELLED": "Cancelled"
+    },
+    "detail": {
+      "items": "Order items",
+      "info": "Customer details",
+      "customer": "Name",
+      "phone": "Phone",
+      "address": "Address",
+      "wilaya": "Wilaya and commune",
+      "placed": "Placed at",
+      "changeStatus": "Change status",
+      "nextStatus": "Next status",
+      "note": "Note (optional)",
+      "notePlaceholder": "e.g. confirmed by phone",
+      "saveStatus": "Update status",
+      "history": "Status history",
+      "noHistory": "No changes yet.",
+      "noTransition": "No transition available from this status."
+    },
+    "errors": {
+      "generic": "Could not save, please retry.",
+      "forbidden": "You do not have permission for this action.",
+      "notFound": "Order not found.",
+      "transition": "Status transition not allowed."
+    },
+    "live": {
+      "on": "Live updates",
+      "connecting": "Connecting"
+    }
+  },
+  "products": {
+    "title": "Products",
+    "subtitle": "Your catalogue: price, stock and publishing state.",
+    "new": "New product",
+    "counts": "{total} products · {published} published",
+    "publish": "Publish",
+    "unpublish": "Unpublish",
+    "loadFailed": "Products could not be loaded. Try again.",
+    "status": {
+      "draft": "Draft",
+      "published": "Published",
+      "archived": "Archived"
+    },
+    "columns": {
+      "product": "Product",
+      "price": "Price",
+      "stock": "Stock",
+      "status": "Status"
+    },
+    "empty": {
+      "title": "No products yet",
+      "body": "Add your first product; it appears in the store once published."
+    },
+    "form": {
+      "createTitle": "New product",
+      "createSubtitle": "Choose “Published” to show it in the store right away.",
+      "editTitle": "Edit product",
+      "name": "Product name",
+      "description": "Description",
+      "price": "Price (DZD)",
+      "compareAtPrice": "Compare-at price (optional)",
+      "stock": "Stock quantity",
+      "lowStockThreshold": "Low-stock threshold",
+      "status": "Publishing state",
+      "statusDraft": "Draft",
+      "statusPublished": "Published",
+      "save": "Save product",
+      "saving": "Saving…",
+      "hint": "Changes appear in the store immediately.",
+      "errors": {
+        "nameLength": "The name is too short (2 characters minimum).",
+        "invalidPrice": "Enter a valid price above zero.",
+        "invalidNumber": "Enter a whole number.",
+        "forbidden": "You do not have permission to edit products.",
+        "generic": "Could not save; check the fields."
+      }
+    }
+  },
+  "storefront": {
+    "eyebrow": "Online store",
+    "intro": "Order now and pay on delivery. We ship to all 58 wilayas.",
+    "productsTitle": "All products",
+    "productsCount": "{count} products",
+    "loadFailed": "Products could not be loaded.",
+    "addToCart": "Add to cart",
+    "outOfStock": "Out of stock",
+    "inStock": "In stock — {count} available",
+    "quantity": "Quantity",
+    "backToStore": "All products",
+    "badges": {
+      "cod": "Cash on delivery",
+      "delivery": "Delivery to 58 wilayas",
+      "returns": "Returns within 7 days"
+    },
+    "empty": {
+      "title": "No published products yet",
+      "body": "Come back soon, the store is being prepared."
+    },
+    "shell": {
+      "cart": "Cart",
+      "codNote": "Cash on delivery — we call you to confirm."
+    }
+  },
+  "cart": {
+    "title": "Your cart",
+    "subtitle": "Adjust quantities, then complete the order.",
+    "update": "Update",
+    "remove": "Remove",
+    "quantity": "Quantity",
+    "lineQuantity": "× {count, number}",
+    "summary": "Order summary",
+    "subtotal": "Subtotal",
+    "shipping": "Delivery",
+    "freeShipping": "Free",
+    "total": "Total",
+    "belowMinimum": "This is below the store minimum.",
+    "checkout": "Complete order",
+    "continue": "Keep shopping",
+    "empty": {
+      "title": "Your cart is empty",
+      "body": "Add a product to start an order.",
+      "action": "Browse products"
+    }
+  },
+  "checkout": {
+    "title": "Complete your order",
+    "subtitle": "Cash on delivery — no card needed.",
+    "name": "Full name",
+    "phone": "Phone number",
+    "wilaya": "Wilaya",
+    "commune": "Commune",
+    "address": "Address",
+    "note": "Note (optional)",
+    "placeOrder": "Place order",
+    "placing": "Placing…",
+    "codNotice": "We call you to confirm before shipping.",
+    "summary": "Order summary",
+    "shipping": "Delivery",
+    "freeShipping": "Free",
+    "total": "Total",
+    "editCart": "Edit cart",
+    "errors": {
+      "required": "This field is required.",
+      "invalidPhone": "Enter a valid Algerian number (e.g. 0555123456).",
+      "generic": "The order could not be sent. Try again.",
+      "emptyCart": "Your cart is empty.",
+      "rateLimited": "Too many attempts, wait a moment.",
+      "storeClosed": "The store is not available right now.",
+      "belowMinimum": "This is below the store minimum.",
+      "outOfStock": "An item ran out of stock; adjust your cart."
+    }
+  },
+  "orderPlaced": {
+    "title": "Order placed",
+    "subtitle": "We will call you to confirm the order and delivery.",
+    "number": "Order number",
+    "customer": "Name",
+    "status": "Status",
+    "statusPending": "Awaiting confirmation",
+    "phone": "Phone",
+    "wilaya": "Wilaya",
+    "total": "Total",
+    "payment": "Payment",
+    "paymentCod": "Cash on delivery",
+    "callNote": "Keep the order number for reference.",
+    "back": "Keep shopping"
+  },
+  "design": {
+    "title": "Dzair design system",
+    "subtitle": "Tokens, components and states — the single reference every screen is built from.",
+    "tokens": "Tokens",
+    "typography": "Typography",
+    "buttons": "Buttons",
+    "badges": "Status",
+    "forms": "Fields",
+    "states": "Content states",
+    "table": "Tables",
+    "feedback": "Feedback",
+    "motion": "Motion",
+    "a11y": "Accessibility",
+    "note": "This page is rendered by the app itself and uses the real tokens, not a static copy.",
+    "sampleHeading": "Every order under control",
+    "sampleBody": "Body text at 15 px, secondary at 13 px, tabular figures on every amount.",
+    "dangerNote": "An action that cannot be undone.",
+    "toastSuccess": "Changes saved.",
+    "toastError": "Could not save, try again.",
+    "emptyTitle": "No orders today",
+    "emptyBody": "The first order will appear here.",
+    "errorTitle": "Could not load data",
+    "errorBody": "Check the connection and try again."
+  },
+  "toast": {
+    "saved": "Saved.",
+    "error": "Something went wrong.",
+    "loggedOut": "Signed out."
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Store identity and contact details shown on invoices and order messages.",
+    "fields": {
+      "name": "Store name",
+      "slug": "URL slug",
+      "orderPrefix": "Order number prefix",
+      "supportPhone": "Support phone",
+      "supportEmail": "Support email"
+    },
+    "save": "Save settings",
+    "saved": "Saved.",
+    "readOnly": "You do not have permission to edit settings.",
+    "errors": {
+      "invalid": "Invalid value",
+      "slugTaken": "This slug is used by another store"
+    }
+  },
+  "customers": {
+    "title": "Customers",
+    "subtitle": "Your customer base with order counts, total spend and last order.",
+    "count": "{count, plural, =0 {No customers} one {1 customer} other {# customers}}",
+    "searchPlaceholder": "Search by name, phone or email",
+    "empty": "No customers yet.",
+    "error": "Could not load customers.",
+    "table": {
+      "name": "Customer",
+      "phone": "Phone",
+      "orders": "Orders",
+      "spent": "Total spent",
+      "lastOrder": "Last order"
+    }
+  },
+  "shipping": {
+    "title": "Shipping",
+    "subtitle": "Available carriers and shipment status.",
+    "error": "Could not load delivery data.",
+    "empty": "No carriers registered yet.",
+    "kpis": {
+      "connected": "Connected carriers",
+      "connectedHint": "out of available carriers",
+      "toShip": "Orders to ship",
+      "toShipHint": "confirmed or shipped",
+      "inTransit": "Shipments in transit",
+      "inTransitHint": "by shipment status",
+      "delivered": "Delivered shipments",
+      "deliveredHint": "total delivered"
+    },
+    "providers": {
+      "title": "Carriers",
+      "description": "Providers available to your workspace.",
+      "company": "Carrier",
+      "api": "Connection",
+      "status": "Status",
+      "apiType": "Direct API",
+      "manualType": "Manual entry",
+      "connected": "Connected",
+      "notConnected": "Not connected",
+      "default": "Default"
+    },
+    "accounts": {
+      "title": "Carrier connections",
+      "description": "Connect your carrier account to create parcels, print labels and receive status updates.",
+      "empty": "No carrier connected yet.",
+      "sandbox": "Sandbox",
+      "default": "Default",
+      "test": "Test connection",
+      "testOk": "Connection works.",
+      "setDefault": "Make default",
+      "disconnect": "Disconnect",
+      "connectCarrier": "Connect {carrier}",
+      "reconnect": "Update {carrier} details",
+      "save": "Save and test",
+      "sandboxMode": "Sandbox mode (no live keys)",
+      "sandboxHint": "Use keys starting with test_ to try connecting and shipping without spending carrier credit.",
+      "isDefault": "Use as this store's default",
+      "webhookSecretHint": "Paste this into the carrier dashboard to verify status updates. It is shown only once.",
+      "success": {
+        "connected": "Carrier connected and tested."
+      },
+      "status": {
+        "connected": "Connected",
+        "notConnected": "Not connected"
+      },
+      "fields": {
+        "id": "API ID",
+        "token": "API token",
+        "from_wilaya": "Origin wilaya",
+        "webhook_secret": "Webhook secret",
+        "key": "Account key",
+        "domain": "Account domain"
+      },
+      "errors": {
+        "generic": "Could not complete the request.",
+        "required": "Fill in the required fields.",
+        "forbidden": "You do not have permission to manage shipping.",
+        "connection": "The carrier connection test failed.",
+        "connectionDetail": "Connection test failed: {message}"
+      }
+    },
+    "ship": {
+      "title": "Shipment",
+      "tracking": "Tracking number",
+      "label": "Print label",
+      "sandbox": "Sandbox",
+      "needsConfirm": "Confirm the order first, then it can be sent to a carrier.",
+      "noAccounts": "No carrier connected",
+      "noAccountsHint": "Connect a carrier on the shipping page to create this shipment.",
+      "success": "Shipment created.",
+      "account": "Carrier",
+      "deliveryType": "Delivery type",
+      "home": "To the door",
+      "desk": "To a pickup desk",
+      "submit": "Send with carrier",
+      "status": {
+        "created": "Created",
+        "in_transit": "In transit",
+        "delivered": "Delivered",
+        "returned": "Returned",
+        "cancelled": "Cancelled",
+        "failed": "Failed"
+      },
+      "errors": {
+        "notConfirmed": "The order must be confirmed before shipping.",
+        "alreadyShipped": "This order already has a shipment.",
+        "noAccount": "No carrier account is connected.",
+        "forbidden": "You do not have permission to create this shipment.",
+        "notFound": "Order not found.",
+        "carrier": "The carrier rejected the parcel.",
+        "carrierDetail": "The carrier rejected the parcel: {message}",
+        "generic": "Could not create the shipment."
+      }
+    }
+  },
+  "reports": {
+    "title": "Reports",
+    "subtitle": "Your store's performance over the last 30 days.",
+    "error": "Could not load reports.",
+    "last30": "Last 30 days",
+    "kpis": {
+      "orders": "Orders",
+      "revenue": "Revenue",
+      "average": "Average order",
+      "delivered": "Delivery rate",
+      "deliveredHint": "of all orders"
+    },
+    "daily": {
+      "title": "Daily revenue",
+      "description": "Last 7 days"
+    },
+    "statuses": {
+      "title": "Orders by status",
+      "description": "Since the store opened"
+    },
+    "products": {
+      "title": "Best-selling products",
+      "description": "Last 30 days",
+      "empty": "No sales yet.",
+      "units": "{count, plural, one {# unit} other {# units}}"
+    },
+    "wilayas": {
+      "title": "Top wilayas",
+      "description": "By wilaya code",
+      "empty": "No orders yet."
+    }
+  },
+  "marketing": {
+    "title": "Marketing",
+    "subtitle": "Promo codes and content pages.",
+    "error": "Could not load marketing data.",
+    "kpis": {
+      "promos": "Promo codes",
+      "activeHint": "{count} active",
+      "redemptions": "Redemptions",
+      "redemptionsHint": "total code uses",
+      "pages": "Content pages",
+      "publishedHint": "{count} published"
+    },
+    "promos": {
+      "title": "Promo codes",
+      "description": "Codes available in your store.",
+      "empty": "No promo codes yet.",
+      "code": "Code",
+      "value": "Value",
+      "uses": "Uses",
+      "status": "Status",
+      "on": "Active",
+      "off": "Paused"
+    },
+    "pages": {
+      "title": "Content pages",
+      "description": "Store information pages.",
+      "empty": "No pages yet.",
+      "live": "Published",
+      "draft": "Draft"
+    }
+  }
+}

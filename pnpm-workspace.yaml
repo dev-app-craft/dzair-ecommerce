@@ -1,0 +1,14 @@
+allowBuilds:
+  '@parcel/watcher': true
+  '@prisma/client': true
+  '@prisma/engines': true
+  '@swc/core': true
+  esbuild: true
+  prisma: true
+minimumReleaseAgeExclude:
+  - '@eloqnt/extractor@0.1.2'
+  - '@eloqnt/icu-minify@4.16.1'
+  - '@eloqnt/swc-plugin-extractor@4.15.3'
+  - lucide-react@1.89.0
+  - next-intl@4.17.1
+  - use-intl@4.16.1
